@@ -28,7 +28,7 @@ A beginner-friendly console-based quiz application developed using C++.
 3. Compile the program:
 
 ```bash
-g++ main.cpp -o quiz
+g++ quiz_v2.cpp -o quiz
 ```
 
 4. Run the program:
